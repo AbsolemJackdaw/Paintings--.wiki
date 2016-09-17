@@ -10,6 +10,10 @@ Select the paintings you want to place down with a cool interface !
 
 _Note on PSG : it was discontinued and I packed my own updated version of it in my Paintings++ Mod !_  
 
+## Downloads and Art Files
+You can download the mod [here](https://github.com/ArtixAllMighty/Paintings--/wiki/Downloads)  
+If you do not feel like drawing your own art files, you can choose some made by other users [here](https://github.com/ArtixAllMighty/Paintings--/wiki/Art-Files)  
+
 ## How to add your own files to the mod  
 1. Make a zip file in which you will put the folder assets/subaraki/art.
     * your .png goes in art folder
