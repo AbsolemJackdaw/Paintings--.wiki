@@ -1,3 +1,4 @@
+![](http://i.imgur.com/fSCcjRX.png)
 # Paintings ++
 
 Paintings++ is a mod that allows you to add more paintings to the game !
