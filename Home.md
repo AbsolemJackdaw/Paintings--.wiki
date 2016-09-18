@@ -13,6 +13,7 @@ _Note on PSG : it was discontinued and I packed my own updated version of it in 
 ## Downloads and Art Files
 You can download the mod [here](https://github.com/ArtixAllMighty/Paintings--/wiki/Downloads)  
 If you do not feel like drawing your own art files, you can choose some made by other users [here](https://github.com/ArtixAllMighty/Paintings--/wiki/Art-Files)  
+Or you could enjoy Hadan's pre-made resourcepack file! [Download it here](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1287285-subarakis-paintings-finally-updated-o?comment=635) (instrcutions included in the link)  
 
 ## How to add your own files to the mod  
 1. Make a zip file in which you will put the folder assets/subaraki/art.
