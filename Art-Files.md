@@ -42,5 +42,7 @@ League of Legends Themed by Tahko (insane) (http://orig00.deviantart.net/0e41/f/
 ![](http://orig00.deviantart.net/0e41/f/2014/197/1/f/league_of_legends_template_by_1acc2imageswtf-d7r18gh.png)  
 
 Thanks you pipou22 for this renaissance themed insane version ! (https://www.dropbox.com/s/az6518e91fqzw1k/insane.png?dl=0)   
-![](https://www.dropbox.com/s/az6518e91fqzw1k/insane.png?dl=0)  
+![](https://www.dropbox.com/s/az6518e91fqzw1k/insane.png)  
 
+a gibea version from hxck, with a lot of random things, miencraft, sailing, movies, faces, paintings, etc etc  
+![](https://dl.dropboxusercontent.com/u/4419170/Misc/Files/Minecraft/gib.png)
