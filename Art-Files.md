@@ -6,7 +6,7 @@ http://minecraft.gamepedia.com/Tutorials/Creating_a_resource_pack
 
 put the art files _(called either, depending on version, sphax, gibea, tinypics, insane or new_insane)_  in the folder "assets/subaraki/art"
 
-put the assets folder and pack.mcmeta in a zipfolder.
+put the assets folder and [pack.mcmeta](http://minecraft.gamepedia.com/Tutorials/Creating_a_resource_pack#pack.mcmeta) in a zipfolder.
 
 you can find a basic texture pack for the paintings here :  
 Resource Pack for Paintings ++ (currently unavailable)
