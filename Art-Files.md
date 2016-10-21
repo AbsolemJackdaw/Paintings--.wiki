@@ -46,3 +46,6 @@ Thanks you pipou22 for this renaissance themed insane version ! (https://www.dro
 
 a gibea version from hxck, with a lot of random things, miencraft, sailing, movies, faces, paintings, etc etc  
 ![](https://dl.dropboxusercontent.com/u/4419170/Misc/Files/Minecraft/gib.png)
+
+A movie/game themed new_insane version by Delkadous (http://i.imgur.com/y0DxuWs.jpg)  
+![](http://i.imgur.com/y0DxuWs.jpg)
