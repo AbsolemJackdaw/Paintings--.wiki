@@ -21,7 +21,7 @@ Or you could enjoy Hadan's pre-made resourcepack file! [Download it here](http:/
     * art folder goes in subaraki folder.
     * subaraki folder goes in assets folder,
     * assets goes in the zip file.
-        * gib.png for the gibea version
+        * gibea.png for the gibea version
         * insane.png for insane version
         * newInsane.png for the organized insane version
         * sphax.png for the sphax version
