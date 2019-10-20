@@ -59,3 +59,7 @@ If you so desire to not use the paintings provided with the mod, you may delete 
 Paste in your own json that you can call anything you'd like.  
 (some fun example are : "mycustompaintings.json" , "moreofthis.json", "nameSurnamePaintings.json", ...)   
 
+You can now restart the game and play.  
+if all is done well, and you had no typo's between your image files and json register file, then you should be golden.  
+
+If you happen to have missing texture issues, make sure to check your JSON file and image file names for any discrepancies !!
