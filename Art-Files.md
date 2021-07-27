@@ -1,6 +1,7 @@
 # Downloadable Art Files
 
-##How to make a Resource Pack 
+## How to make a Resource Pack 
+NOTE : THIS IS PRE 1.14  
 
 http://minecraft.gamepedia.com/Tutorials/Creating_a_resource_pack  
 
