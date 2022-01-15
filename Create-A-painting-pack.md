@@ -3,9 +3,9 @@ Make a [ResourcePack](https://minecraft.gamepedia.com/Tutorials/Creating_a_resou
 * assets/paintings/textures/painting   
 
 All of your painting images go into the painting folder !   
-(note that there's two painting folder : one with and one without s. its very important !)    
+_**(note that there's two painting folder : one with and one without s. its very important !)**_    
 
-One image is One Painting. keep the image sizes in multiples from 16 !   
+One image is One Painting. keep the image dimensions in multiples of 16 ! (16 pixels = one block)   
 
 ### the JSON file to register your paintings   
 
@@ -30,6 +30,8 @@ You can use a [JSON Parser](http://json.parser.online.fr) to check if your file 
 * "name" is the name of your image file . In the example, we have a picture called lagune.png in our ResourcePack
 * you can either use "x" and "y" to define the shape of the Painting.
 * or you can use "square" to define a square shape for square paintings
+* **to ensure compatibility with other PaintingPacks, try to make each file name as unique as possible. Suggested is to prefix the name of your image with a unique identifier : "absolem_lagune" instead of "lagune"**  
+* **to ensure compatibility with other PaintingPacks, try to make your json file name as unique as possible. suggested is to add your name as a suffix to the json : "absolem_pretty_landscapes.json"**  
 
 ### ISSUES / DEBUGGING  
 The painting++ json file reader log is pretty extensive.  
