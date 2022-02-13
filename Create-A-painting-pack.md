@@ -33,6 +33,8 @@ You can use a [JSON Parser](http://json.parser.online.fr) to check if your file 
 * **to ensure compatibility with other PaintingPacks, try to make each file name as unique as possible. Suggested is to prefix the name of your image with a unique identifier : "absolem_lagune" instead of "lagune"**  
 * **to ensure compatibility with other PaintingPacks, try to make your json file name as unique as possible. suggested is to add your name as a suffix to the json : "absolem_pretty_landscapes.json"**  
 
+**The json file can go anywhere inside of your resourcepack, but best practice is to put it at root level, next to the folder and you .mcmeta file**
+
 ### ISSUES / DEBUGGING  
 The painting++ json file reader log is pretty extensive.  
 It has been made as readable as possible, with all info present.  
