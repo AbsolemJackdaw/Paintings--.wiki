@@ -29,7 +29,7 @@ if the server's painting entity registry does not match up with the clients, the
 make sure your client has at least the same pack as the server.
 you can have more packs installed, but wont be useable on the server you connect to.
 
-### Advanced options 
+### Advanced options (1.18.2 and up)  
 Tags :   
 'anim' : adding the anim tag to a painting entry allows you to add support for animated paintings, which have files longer then one painting size.  
 give the x and y values the size of the regular painting, and the anim value the size of the length of the actual file. this will allow the painting gui to crop your painting correctly and not have it show up squashed.  
