@@ -34,7 +34,7 @@ Tags :
 'anim' : adding the anim tag to a painting entry allows you to add support for animated paintings, which have files longer then one painting size.  
 give the x and y values the size of the regular painting, and the anim value the size of the length of the actual file. this will allow the painting gui to crop your painting correctly and not have it show up squashed.  
 
-new namespace : 
+New Namespace :  
 you can add a namespace to your painting entry. instead of just giving it the file name , you can add a unique identifier to the name.  
 This does not have to be reflected by the file !  
 example : `"name" : "bobby:testpainting"`  
