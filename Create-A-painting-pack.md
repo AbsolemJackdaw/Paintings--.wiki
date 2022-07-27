@@ -5,7 +5,7 @@ Make a [ResourcePack](https://minecraft.gamepedia.com/Tutorials/Creating_a_resou
 All of your painting images go into the painting folder !   
 _**(note that there's two painting folder : one with and one without s. its very important !)**_    
 
-One image is One Painting. keep the image dimensions in multiples of 16 ! (16 pixels = one block)   
+One image is One Painting. keep the image dimensions in multiples of 16 or your painting may come out stretched ! (16 pixels = one block)   
 
 ### the JSON file to register your paintings   
 
