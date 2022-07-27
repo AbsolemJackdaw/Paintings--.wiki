@@ -35,6 +35,19 @@ You can use a [JSON Parser](http://json.parser.online.fr) to check if your file 
 
 **The json file can go anywhere inside of your resourcepack, but best practice is to put it at root level, next to the folder and you .mcmeta file**
 
+### Advanced options (1.18.2 and up)  
+Tags :   
+'anim' : adding the anim tag to a painting entry allows you to add support for animated paintings, which have files longer then one painting size.  
+give the x and y values the size of the regular painting, and the anim value the size of the length of the actual file. this will allow the painting gui to crop your painting correctly and not have it show up squashed.  
+
+New Namespace :  
+you can add a namespace to your painting entry. instead of just giving it the file name , you can add a unique identifier to the name.  
+This does not have to be reflected by the file !  
+example : `"name" : "bobby:testpainting"`  
+this moves the folder structure for this painting's file from ``assets/paintings/textures/painting`` to ``assets/bobby/textures/painting``  
+This is very useful in case of suspected duplicates or to not have other packs influence your file names.  
+If possible, it is advised to use this approach
+
 ### ISSUES / DEBUGGING  
 The painting++ json file reader log is pretty extensive.  
 It has been made as readable as possible, with all info present.  
