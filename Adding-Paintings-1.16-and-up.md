@@ -24,7 +24,7 @@ The folder does not receive copies anymore, and no more paintings are read out o
 
 * _**after 1.18.2 : paintings++ versions 9.1.2.0 and up**_ : you must include the resourcepacks in a ``resourcepacks`` folder. the resourcepack can be stripped of all textures, but the painting entries will still be read out of resourcepack zip files ! 
 
-Servers generally do not come included with a ``resourepacks`` folder. You can create this one yourself inside of the server running directory, and include the painting pack in there.  
+Servers generally do not come included with a ``resourcepacks`` folder. You can create this one yourself inside of the server running directory, and include the painting pack in there.  
 
 important notice for forge : 
 if the server's painting entity registry does not match up with the clients, the client wont be able to connect. 
