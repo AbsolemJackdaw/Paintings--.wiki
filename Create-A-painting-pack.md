@@ -13,6 +13,8 @@ One image is One Painting. keep the image dimensions in multiples of 16 or your 
 1.18.2 or before : try and give the file a unique name. it will be put in a folder with many other files.  
 _**1.18.2 and later**_ : the JSON file should be called **paintings++.json** and be situated at root level of your painting pack.  
 
+#### contents of the JSON file  
+
 make a json file with the following structure:   
 ```
 {
