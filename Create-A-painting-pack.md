@@ -1,3 +1,13 @@
+### Visual User Interface : Painting Pack Maker  
+https://github.com/AbsolemJackdaw/PaintingPackMaker  
+Visit the painting pack maker github to download the program.  
+PPM runs on java, which you should already have if you play minecraft.  
+![](https://i.imgur.com/4upR0iJ.png)
+
+
+
+For manual pack making, check out : 
+
 ### PNG Image Files
 Make a [ResourcePack](https://minecraft.gamepedia.com/Tutorials/Creating_a_resource_pack) with the following file structure :  
 * assets/paintings/textures/painting   
