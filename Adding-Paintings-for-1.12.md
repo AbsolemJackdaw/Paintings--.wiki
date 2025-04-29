@@ -105,11 +105,11 @@ and its corresponding YourNameHere.json:
   }
 }
 ```  
-This might seem confusing at first (because it is) but no need to be discouraged.
+This might seem confusing at first but no need to be discouraged.
 To make it simpler to understand, consider this next image in which I superposed the "pattern" part onto the image: 
 
 ![extended.png w/pattern](https://i.imgur.com/oWjv4vH.png)  
-You might notice now, that every painting type got assigned its own letter (uppercase and lowercase are differenciated).
-If you're making one yourself and notice that you have an empty space in your image, do not fret. Just take your .json file and find this empty space in your pattern and just leave it empy with a simple space for each letter that doesn't fit.
+You might notice now, that every painting type got assigned its own letter (uppercase and lowercase are differentiated).
+If you're making one yourself and notice that you have an empty space in your image, do not fret. Just take your .json file and find this empty space in your pattern and just leave it empty with a simple space for each letter that doesn't fit.
 
 When you've finished making your painting pack and want to use it, see point 1.
